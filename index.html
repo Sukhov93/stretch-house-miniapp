@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stretch House — Mini App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">STRETCH <span>HOUSE</span></div>
+    <nav class="tabs" role="tablist" aria-label="Основные разделы">
+      <button class="tab active" data-tab="home" role="tab" aria-selected="true">Главная</button>
+      <button class="tab" data-tab="promos" role="tab">Акции</button>
+      <button class="tab" data-tab="schedule" role="tab">Расписание</button>
+      <button class="tab" data-tab="lead" role="tab">Чек-листы</button>
+      <button class="tab" data-tab="faq" role="tab">FAQ</button>
+    </nav>
+  </header>
+
+  <main class="screen">
+    <section id="home" class="panel active" role="tabpanel">
+      <h1>Stretch House</h1>
+      <p class="subtitle">Студия женского фитнеса и растяжки</p>
+      <div class="cta-row">
+        <a class="btn primary" data-goto="schedule">Записаться</a>
+        <a class="btn" data-goto="promos">Посмотреть акции</a>
+      </div>
+      <div class="cards two">
+        <article class="card">
+          <h3>Новый челлендж</h3>
+          <p>30 дней — гибкость и тонус. Присоединяйся!</p>
+          <button class="btn small" data-goto="promos">Участвовать</button>
+        </article>
+        <article class="card">
+          <h3>Чек-листы бесплатно</h3>
+          <p>10 PDF-гайдов для быстрых результатов.</p>
+          <button class="btn small" data-goto="lead">Скачать</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="promos" class="panel" role="tabpanel">
+      <h2>Действующие акции</h2>
+      <div id="promo-list" class="cards"></div>
+    </section>
+
+    <section id="schedule" class="panel" role="tabpanel">
+      <h2>Расписание</h2>
+      <div class="filters">
+        <label>День: <select id="day-filter"><option value="all">Все</option></select></label>
+        <label>Направление: <select id="type-filter"><option value="all">Все</option></select></label>
+        <label>Тренер: <select id="coach-filter"><option value="all">Все</option></select></label>
+      </div>
+      <div id="schedule-list" class="list"></div>
+      <dialog id="book-modal">
+        <form method="dialog" class="modal">
+          <h3>Запись на тренировку</h3>
+          <p id="modal-slot"></p>
+          <input id="name" required placeholder="Имя" />
+          <input id="phone" required placeholder="Телефон" />
+          <menu>
+            <button class="btn" value="cancel">Отмена</button>
+            <button class="btn primary" value="default">Записаться</button>
+          </menu>
+        </form>
+      </dialog>
+    </section>
+
+    <section id="lead" class="panel" role="tabpanel">
+      <h2>Получите 10 чек-листов Stretch House</h2>
+      <p class="subtitle">Оставьте контакты — ссылка на PDF появится сразу, а также придёт на e‑mail.</p>
+      <form id="lead-form" class="form">
+        <input type="text" id="lead-name" placeholder="Имя" required />
+        <input type="email" id="lead-email" placeholder="E‑mail" required />
+        <button class="btn primary" type="submit">Скачать</button>
+      </form>
+      <div id="lead-success" class="hidden success">
+        ✅ Готово! <a id="lead-link" href="#" download>Скачать PDF‑пакет</a>
+      </div>
+    </section>
+
+    <section id="faq" class="panel" role="tabpanel">
+      <h2>Вопрос‑ответ</h2>
+      <div id="faq-list" class="accordion"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>© Stretch House · mini app demo</small>
+  </footer>
+</body>
+</html>
