@@ -13,7 +13,20 @@ const state = {
     {day:"Сб", time:"10:00", type:"Стретчинг", coach:"Анна", room:"Зал 1"}
   ],
   faq: [
-    {q:"Сколько длится тренировка?", a:"Обычно 60 минут (есть форматы 45/90)."},
+    {q:"Расписание", a:"Расписание занятий по адресу Челнокова, 1 🦋
+https://stretch-house.fitbase.io/schedule-fitbase-widget?club=27
+
+Расписание занятий по адресу Клиническая, 77 🦋
+https://stretch-house.fitbase.io/schedule-fitbase-widget?club=39
+
+Расписание занятий по адресу Леонова, 47🦋
+https://stretch-house.fitbase.io/schedule-fitbase-widget?club=55
+
+Расписание занятий по адресу Батальная 2В🦋
+https://stretch-house.fitbase.io/schedule-fitbase-widget?club=71
+
+Расписание занятий по адресу Согласия 15а🦋
+https://stretch-house.fitbase.io/schedule-fitbase-widget?club=96."},
     {q:"Можно ли прийти без подготовки?", a:"Да! Есть группы для новичков."},
     {q:"Что взять с собой?", a:"Удобную форму, носки. Коврики есть в студии."},
     {q:"Можно ли заморозить абонемент?", a:"Да, до 14 дней, предупредите администратора."},
